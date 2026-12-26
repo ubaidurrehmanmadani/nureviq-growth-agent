@@ -1,0 +1,26 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+*.tmp
+
+# Local environment & secret files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# Private keys & GCP service account credentials
+*.pem
+*.key
+*.p12
+*.pfx
+service-account*.json
+credentials*.json
+*adc*.json
+
+# Ephemeral runtime state files (synthetic fixture JSON files remain tracked)
+data/agent_runs.json
+data/workflow_campaigns.json

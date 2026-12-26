@@ -1,0 +1,63 @@
+[
+  {
+    "id": "hcamp-oct-wknd",
+    "name": "October Weekend Family & Glow Bundles",
+    "merchantIds": [
+      "m-rest",
+      "m-salon"
+    ],
+    "targetSegment": "Loyal",
+    "offerId": "off-rest-wknd-oct",
+    "discountPercent": 18,
+    "budgetPkr": 38000,
+    "spendPkr": 36400,
+    "startDate": "2026-10-01",
+    "endDate": "2026-10-31",
+    "redemptions": 92,
+    "attributedRevenuePkr": 248000,
+    "incrementalRevenuePkr": 146000,
+    "actualProfitMargin": 0.274,
+    "status": "Completed",
+    "summary": "Strong repeat weekend lift at Khyber Hearth and Zara Studio; ended Oct 31 without replacement."
+  },
+  {
+    "id": "hcamp-oct-pret",
+    "name": "Autumn Pret Launch",
+    "merchantIds": [
+      "m-cloth"
+    ],
+    "targetSegment": "High-Value",
+    "offerId": "off-cloth-season",
+    "discountPercent": 15,
+    "budgetPkr": 24000,
+    "spendPkr": 22900,
+    "startDate": "2026-10-01",
+    "endDate": "2026-11-20",
+    "redemptions": 48,
+    "attributedRevenuePkr": 264000,
+    "incrementalRevenuePkr": 118000,
+    "actualProfitMargin": 0.258,
+    "status": "Completed",
+    "summary": "High AOV basket uplift in Hayatabad and DHA Peshawar segments."
+  },
+  {
+    "id": "hcamp-dec-flash",
+    "name": "December Winter Capsule Clearance",
+    "merchantIds": [
+      "m-cloth"
+    ],
+    "targetSegment": "Price-Sensitive",
+    "offerId": "off-cloth-clear",
+    "discountPercent": 20,
+    "budgetPkr": 20000,
+    "spendPkr": 18500,
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-25",
+    "redemptions": 34,
+    "attributedRevenuePkr": 174000,
+    "incrementalRevenuePkr": 79000,
+    "actualProfitMargin": 0.214,
+    "status": "Completed",
+    "summary": "Effective volume driver on weekends, though tighter margin than 12-15% offers."
+  }
+]

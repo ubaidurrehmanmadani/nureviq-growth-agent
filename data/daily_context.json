@@ -1,0 +1,604 @@
+[
+  {
+    "date": "2026-10-01",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-02",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-03",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-04",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-05",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-06",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-07",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-08",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-09",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-10",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-11",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-12",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-13",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-14",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-15",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-16",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-17",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-18",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Light Rain",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-19",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-20",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-21",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-22",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-23",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-24",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-25",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-10-26",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-27",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-28",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-29",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-30",
+    "monthKey": "2026-10",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-10-31",
+    "monthKey": "2026-10",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Weekend bundle offers active (HEARTHWKND20, GLOWWKND18)"
+  },
+  {
+    "date": "2026-11-01",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Light Rain",
+    "notes": "Weekend bundle offers expired on Oct 31; wet/hazy weather also recorded"
+  },
+  {
+    "date": "2026-11-02",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-03",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-04",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-05",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-06",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-07",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Clear weather weekend, but weekend bundle offers expired on Oct 31"
+  },
+  {
+    "date": "2026-11-08",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Clear weather weekend, but weekend bundle offers expired on Oct 31"
+  },
+  {
+    "date": "2026-11-09",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-10",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-11",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-12",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-13",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-14",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Haze",
+    "notes": "Weekend bundle offers expired on Oct 31; wet/hazy weather also recorded"
+  },
+  {
+    "date": "2026-11-15",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Light Rain",
+    "notes": "Weekend bundle offers expired on Oct 31; wet/hazy weather also recorded"
+  },
+  {
+    "date": "2026-11-16",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-17",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-18",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-19",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-20",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-21",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Clear weather weekend, but weekend bundle offers expired on Oct 31"
+  },
+  {
+    "date": "2026-11-22",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Clear weather weekend, but weekend bundle offers expired on Oct 31"
+  },
+  {
+    "date": "2026-11-23",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-24",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-25",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-26",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-27",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-11-28",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Light Rain",
+    "notes": "Weekend bundle offers expired on Oct 31; wet/hazy weather also recorded"
+  },
+  {
+    "date": "2026-11-29",
+    "monthKey": "2026-11",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Clear weather weekend, but weekend bundle offers expired on Oct 31"
+  },
+  {
+    "date": "2026-11-30",
+    "monthKey": "2026-11",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-01",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-02",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Haze",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-03",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-04",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-05",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Clear",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-06",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Cool",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-07",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-08",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-09",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-10",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-11",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-12",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Haze",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-13",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Cool",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-14",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-15",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-16",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-17",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-18",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-19",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Cool",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-20",
+    "monthKey": "2026-12",
+    "isWeekend": true,
+    "weatherCondition": "Haze",
+    "notes": "Partial December recovery via Clothing winter clearance"
+  },
+  {
+    "date": "2026-12-21",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-22",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-23",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-24",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Cool",
+    "notes": "Normal operating day"
+  },
+  {
+    "date": "2026-12-25",
+    "monthKey": "2026-12",
+    "isWeekend": false,
+    "weatherCondition": "Clear",
+    "notes": "Normal operating day"
+  }
+]

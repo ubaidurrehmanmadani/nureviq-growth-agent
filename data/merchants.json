@@ -1,0 +1,41 @@
+[
+  {
+    "id": "m-rest",
+    "name": "Khyber Hearth Restaurant",
+    "category": "Restaurant",
+    "neighborhood": "University Town",
+    "cogsRatio": 0.42,
+    "overheadRatio": 0.18,
+    "minProfitMargin": 0.2,
+    "maxAllowedDiscount": 0.25,
+    "avgPrepCostPkr": 95,
+    "baselineMonthlyRevenuePkr": 540000,
+    "maxCapacityOrdersPerMonth": 320
+  },
+  {
+    "id": "m-salon",
+    "name": "Zara Studio Salon",
+    "category": "Salon",
+    "neighborhood": "Hayatabad Phase 3",
+    "cogsRatio": 0.28,
+    "overheadRatio": 0.24,
+    "minProfitMargin": 0.28,
+    "maxAllowedDiscount": 0.25,
+    "avgPrepCostPkr": 140,
+    "baselineMonthlyRevenuePkr": 460000,
+    "maxCapacityOrdersPerMonth": 210
+  },
+  {
+    "id": "m-cloth",
+    "name": "Frontier Threads Apparel",
+    "category": "Clothing Store",
+    "neighborhood": "Saddar Commercial",
+    "cogsRatio": 0.46,
+    "overheadRatio": 0.14,
+    "minProfitMargin": 0.18,
+    "maxAllowedDiscount": 0.3,
+    "avgPrepCostPkr": 110,
+    "baselineMonthlyRevenuePkr": 610000,
+    "maxCapacityOrdersPerMonth": 240
+  }
+]

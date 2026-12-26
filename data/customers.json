@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "c-001",
+    "name": "Ayesha Orakzai",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-08-08",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-002",
+    "name": "Bilal Raza",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-01-15",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-003",
+    "name": "Sana Bangash",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-05-19",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-004",
+    "name": "Hamza Mohmand",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-08-24",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-005",
+    "name": "Zainab Durrani",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-18",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-006",
+    "name": "Usman Wazir",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-03-21",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-007",
+    "name": "Hira Shinwari",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-21",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-008",
+    "name": "Omar Niazi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-19",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-009",
+    "name": "Fatima Khattak",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-07-10",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-010",
+    "name": "Saad Swati",
+    "neighborhood": "University Town",
+    "signupDate": "2026-01-11",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-011",
+    "name": "Maryam Yousafzai",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-04-17",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-012",
+    "name": "Taimur Qureshi",
+    "neighborhood": "University Town",
+    "signupDate": "2026-06-09",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-013",
+    "name": "Nadia Afridi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-01-23",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-014",
+    "name": "Faisal Malik",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-05-10",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-015",
+    "name": "Amna Khan",
+    "neighborhood": "University Town",
+    "signupDate": "2026-03-14",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-016",
+    "name": "Kamran Orakzai",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-03",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-017",
+    "name": "Rabia Raza",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-06-02",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-018",
+    "name": "Arslan Bangash",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-07-18",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-019",
+    "name": "Maham Mohmand",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-08-18",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-020",
+    "name": "Salman Durrani",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-03-21",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-021",
+    "name": "Kiran Wazir",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-05-09",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-022",
+    "name": "Tariq Shinwari",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-08-24",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-023",
+    "name": "Mehwish Niazi",
+    "neighborhood": "University Town",
+    "signupDate": "2026-05-13",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-024",
+    "name": "Imran Khattak",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-03-18",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-025",
+    "name": "Sadia Swati",
+    "neighborhood": "University Town",
+    "signupDate": "2026-08-10",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-026",
+    "name": "Daniyal Yousafzai",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-02-24",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-027",
+    "name": "Nimra Qureshi",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-01-16",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-028",
+    "name": "Zeeshan Afridi",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-07-25",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-029",
+    "name": "Areeba Malik",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-08-04",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-030",
+    "name": "Adnan Khan",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-06-26",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-031",
+    "name": "Lubna Orakzai",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-07",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-032",
+    "name": "Farhan Raza",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-07-24",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-033",
+    "name": "Sumbul Bangash",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-06",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-034",
+    "name": "Waqas Mohmand",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-05-14",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-035",
+    "name": "Amina Durrani",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-02-27",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-036",
+    "name": "Hassan Wazir",
+    "neighborhood": "University Town",
+    "signupDate": "2026-06-16",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-037",
+    "name": "Erum Shinwari",
+    "neighborhood": "University Town",
+    "signupDate": "2026-07-17",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-038",
+    "name": "Haris Niazi",
+    "neighborhood": "University Town",
+    "signupDate": "2026-02-14",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-039",
+    "name": "Palwasha Khattak",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-06-01",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-040",
+    "name": "Rizwan Swati",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-07-04",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-041",
+    "name": "Ayesha Durrani",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-02-24",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-042",
+    "name": "Bilal Wazir",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-02-25",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-043",
+    "name": "Sana Shinwari",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-11",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-044",
+    "name": "Hamza Niazi",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-01-24",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-045",
+    "name": "Zainab Khattak",
+    "neighborhood": "University Town",
+    "signupDate": "2026-02-08",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-046",
+    "name": "Usman Swati",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-07-14",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-047",
+    "name": "Hira Yousafzai",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-08",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-048",
+    "name": "Omar Qureshi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-07-06",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-049",
+    "name": "Fatima Afridi",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-08-16",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-050",
+    "name": "Saad Malik",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-05-19",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-051",
+    "name": "Maryam Khan",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-03-01",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-052",
+    "name": "Taimur Orakzai",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-01-20",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-053",
+    "name": "Nadia Raza",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-08-23",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-054",
+    "name": "Faisal Bangash",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-03-26",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-055",
+    "name": "Amna Mohmand",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-03-22",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-056",
+    "name": "Kamran Durrani",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-06-16",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-057",
+    "name": "Rabia Wazir",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-11",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-058",
+    "name": "Arslan Shinwari",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-03-22",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-059",
+    "name": "Maham Niazi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-12",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-060",
+    "name": "Salman Khattak",
+    "neighborhood": "University Town",
+    "signupDate": "2026-02-24",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-061",
+    "name": "Kiran Swati",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-08-09",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-062",
+    "name": "Tariq Yousafzai",
+    "neighborhood": "University Town",
+    "signupDate": "2026-08-12",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-063",
+    "name": "Mehwish Qureshi",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-04-06",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-064",
+    "name": "Imran Afridi",
+    "neighborhood": "University Town",
+    "signupDate": "2026-07-25",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-065",
+    "name": "Sadia Malik",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-02-09",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-066",
+    "name": "Daniyal Khan",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-07-07",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-067",
+    "name": "Nimra Orakzai",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-01-07",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-068",
+    "name": "Zeeshan Raza",
+    "neighborhood": "University Town",
+    "signupDate": "2026-08-06",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-069",
+    "name": "Areeba Bangash",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-03-09",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-070",
+    "name": "Adnan Mohmand",
+    "neighborhood": "University Town",
+    "signupDate": "2026-05-27",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-071",
+    "name": "Lubna Durrani",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-08-20",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-072",
+    "name": "Farhan Wazir",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-05-22",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-073",
+    "name": "Sumbul Shinwari",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-04-20",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-074",
+    "name": "Waqas Niazi",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-03-19",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-075",
+    "name": "Amina Khattak",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-08",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-076",
+    "name": "Hassan Swati",
+    "neighborhood": "University Town",
+    "signupDate": "2026-02-11",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-077",
+    "name": "Erum Yousafzai",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-25",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-078",
+    "name": "Haris Qureshi",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-02-04",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-079",
+    "name": "Palwasha Afridi",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-05-01",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-080",
+    "name": "Rizwan Malik",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-05-08",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-081",
+    "name": "Ayesha Khattak",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-07-26",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-082",
+    "name": "Bilal Swati",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-06-02",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-083",
+    "name": "Sana Yousafzai",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-06-08",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-084",
+    "name": "Hamza Qureshi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-05-15",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-085",
+    "name": "Zainab Afridi",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-03-16",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-086",
+    "name": "Usman Malik",
+    "neighborhood": "University Town",
+    "signupDate": "2026-04-16",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-087",
+    "name": "Hira Khan",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-04-11",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-088",
+    "name": "Omar Orakzai",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-04-13",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-089",
+    "name": "Fatima Raza",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-06-05",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-090",
+    "name": "Saad Bangash",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-08-08",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-091",
+    "name": "Maryam Mohmand",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-07-23",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-092",
+    "name": "Taimur Durrani",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-06-18",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-093",
+    "name": "Nadia Wazir",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-06-20",
+    "preferredMerchantId": "m-rest",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-094",
+    "name": "Faisal Shinwari",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-03-10",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-095",
+    "name": "Amna Niazi",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-04-15",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-096",
+    "name": "Kamran Khattak",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-08-13",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-097",
+    "name": "Rabia Swati",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-05-15",
+    "preferredMerchantId": "m-salon",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-098",
+    "name": "Arslan Yousafzai",
+    "neighborhood": "Saddar",
+    "signupDate": "2026-01-18",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-099",
+    "name": "Maham Qureshi",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-01-15",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-100",
+    "name": "Salman Afridi",
+    "neighborhood": "Hayatabad Phase 2",
+    "signupDate": "2026-08-16",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-101",
+    "name": "Kiran Malik",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-01-22",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-102",
+    "name": "Tariq Khan",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-07-11",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-103",
+    "name": "Mehwish Orakzai",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-01-24",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-104",
+    "name": "Imran Raza",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-08-21",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-105",
+    "name": "Sadia Bangash",
+    "neighborhood": "University Town",
+    "signupDate": "2026-08-18",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-106",
+    "name": "Daniyal Mohmand",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-02-07",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-107",
+    "name": "Nimra Durrani",
+    "neighborhood": "University Town",
+    "signupDate": "2026-01-26",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-108",
+    "name": "Zeeshan Wazir",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-05-06",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-109",
+    "name": "Areeba Shinwari",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-04-13",
+    "preferredMerchantId": "m-salon",
+    "channel": "Social",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-110",
+    "name": "Adnan Niazi",
+    "neighborhood": "Warsak Road",
+    "signupDate": "2026-02-24",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-111",
+    "name": "Lubna Khattak",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-07-06",
+    "preferredMerchantId": "m-rest",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-112",
+    "name": "Farhan Swati",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-08-10",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": false
+  },
+  {
+    "id": "c-113",
+    "name": "Sumbul Yousafzai",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-06-05",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-114",
+    "name": "Waqas Qureshi",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-07-07",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-115",
+    "name": "Amina Afridi",
+    "neighborhood": "University Town",
+    "signupDate": "2026-08-26",
+    "preferredMerchantId": "m-salon",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-116",
+    "name": "Hassan Malik",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-07-10",
+    "preferredMerchantId": "m-cloth",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-117",
+    "name": "Erum Khan",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-05-19",
+    "preferredMerchantId": "m-rest",
+    "channel": "Walk-in",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-118",
+    "name": "Haris Orakzai",
+    "neighborhood": "Hayatabad Phase 4",
+    "signupDate": "2026-03-02",
+    "preferredMerchantId": "m-salon",
+    "channel": "App",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-119",
+    "name": "Palwasha Raza",
+    "neighborhood": "DHA Peshawar",
+    "signupDate": "2026-01-03",
+    "preferredMerchantId": "m-cloth",
+    "channel": "Referral",
+    "consentForOffers": true
+  },
+  {
+    "id": "c-120",
+    "name": "Rizwan Bangash",
+    "neighborhood": "Gulbahar",
+    "signupDate": "2026-02-15",
+    "preferredMerchantId": "m-rest",
+    "channel": "Social",
+    "consentForOffers": true
+  }
+]

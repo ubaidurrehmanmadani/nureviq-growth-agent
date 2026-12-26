@@ -1,0 +1,6 @@
+{
+  "name": "NUREVIQ AI Growth Agent",
+  "description": "Agentic AI merchant growth platform with deterministic financial analytics, customer segmentation, multi-step Gemini function calling, campaign planning, human approval workflows, and dynamic constraint replanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
