@@ -52,3 +52,21 @@ Executed on Node.js `v22.24.0` against the live Express server through the Nginx
 
 - Production Cloud Run Vertex AI ADC runtime execution (`NODE_ENV=production` with IAM service account `roles/aiplatform.user`) has not yet been deployed or executed against GCP.
 - Multi-instance distributed persistence still requires migrating local JSON files to Firestore or Cloud SQL before scaling horizontally.
+
+
+## Production Cloud Run verification — 26 December 2026 (PKT)
+
+This section supersedes the earlier note that production had not been deployed or tested.
+
+Live URL: https://nureviq-growth-agent-664222941126.asia-south1.run.app
+
+| Production smoke test | Observed result |
+| --- | --- |
+| Cloud Run console | Healthy, serving traffic, asia-south1 |
+| Provider | Vertex AI (ADC), gemini-3.5-flash-lite, Configured |
+| Sales diagnosis | Existing successful live result observed: 2 tool calls, 4,415 ms, 21.26% weekend revenue decline |
+| Dynamic replan | PASS: PKR 40,000, salon cap 15%, all three merchant checks passed; projected revenue PKR 153,194; projected margin 25.1% |
+| Infeasible stress test | PASS: 60% restaurant margin requirement rejected; attainable margin 36.96%; no approval submission control |
+| Human approval | PASS: submitted and approved simulated revised campaign wcamp-954587, audit note recorded; approval disabled for violated baseline |
+
+These are observed production browser checks, not a rerun of the original nine automated tests. No real customer messages were sent. Revenue and margin projections are synthetic estimates. Production AI comparison and insufficient-evidence scenarios were not independently rerun during this verification. Cloud Run local JSON state is ephemeral across restarts; durable storage is needed before production scaling.
